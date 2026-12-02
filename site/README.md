@@ -15,10 +15,29 @@ python3 -m http.server 9000 --directory docs
 
 The site still deploys from committed files in `docs/`, so run `npm run build` before committing site changes.
 
-Install the native Perfect Doc executable on `PATH` as described in [the root README](../README.md#project-checks).
-After Markdown changes, run `npm run check:docs` from the repository root. This uses `perfect-doc.toml` and runs
-`perfect-doc check . --offline --no-banner`. It scans maintained Markdown and resolves site links from `docs/`.
-Run the build first if a linked page or asset changed. `npm run validate` includes this check.
+## Project Checks
+
+Install the native [Perfect Doc executable](https://github.com/btfranklin/perfect-doc#build-and-install)
+and put it on your `PATH`. On supported systems, use:
+
+```sh
+brew install btfranklin/tap/perfect-doc
+```
+
+Run the documentation check from the repository root after Markdown changes:
+
+```sh
+npm run check:docs
+```
+
+This runs `perfect-doc check . --offline --no-banner` with [perfect-doc.toml](../perfect-doc.toml).
+The check scans maintained Markdown, including site content and resume sources. It checks document structure
+and local references. It does not check facts, code behavior, or external link availability.
+Site links start at `docs/`. Sources can be outside this web root. Eleventy supplies some headings, so the
+check allows Markdown fragments and does not require a first heading level or consecutive heading levels.
+
+Run `npm run build` before `npm run validate`. The full validation command includes the documentation check,
+HTML validation, and the existing site checks.
 
 ## Content
 

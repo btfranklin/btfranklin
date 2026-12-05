@@ -2,7 +2,7 @@
 title: "personalitygen"
 repo_url: "https://github.com/btfranklin/personalitygen"
 status: "active"
-order: 5
+order: 8
 updated: "November 2026"
 tags:
   - "project"

@@ -2,8 +2,8 @@
 title: "contract4agents"
 repo_url: "https://github.com/btfranklin/contract4agents"
 status: "active"
-order: 4
-updated: "November 2026"
+order: 3
+updated: "December 2026"
 tags:
   - "project"
 permalink: false

@@ -2,7 +2,7 @@
 title: "pywebview-htmx"
 repo_url: "https://github.com/btfranklin/pywebview-htmx"
 status: "active"
-order: 6
+order: 9
 updated: "November 2026"
 tags:
   - "project"

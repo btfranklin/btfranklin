@@ -2,7 +2,7 @@
 title: "startunnel"
 repo_url: "https://github.com/btfranklin/startunnel"
 status: "active"
-order: 1
+order: 7
 updated: "November 2026"
 tags:
   - "project"

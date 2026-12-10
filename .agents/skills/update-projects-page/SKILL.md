@@ -88,7 +88,7 @@ Only active project cards use images.
 
 ## 6. Regenerate And Verify
 
-Never hand-edit `docs/index.html` or `docs/styles.min.css`.
+Never hand-edit `docs/index.html` or `docs/styles.css`.
 
 Run from the repository root:
 

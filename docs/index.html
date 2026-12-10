@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth dark">
+<html lang="en" class="site-theme">
 
 <head>
     <meta charset="UTF-8" />
@@ -12,796 +12,796 @@
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap"
         rel="stylesheet">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link href="/styles.min.css" rel="stylesheet" />
+    <link href="/styles.css" rel="stylesheet" />
 </head>
 
 <body
-    class="bg-zinc-50 dark:bg-gray-950 text-zinc-900 dark:text-zinc-100 font-sans antialiased selection:bg-cyan-500 selection:text-white">
+    class="site-body">
 
-    <div id="circuitContainer" class="fixed inset-0 z-[-1] pointer-events-none opacity-40 dark:opacity-30">
-        <canvas id="circuitCanvas" class="w-full h-full"></canvas>
+    <div id="circuitContainer" class="circuit-background">
+        <canvas id="circuitCanvas" class="circuit-canvas"></canvas>
     </div>
     <script async defer src="/circuits.js"></script>
 
-    <div class="relative min-h-screen flex flex-col">
+    <div class="site-shell">
 <header
-    class="sticky top-0 z-20 border-b border-zinc-200/60 dark:border-zinc-800/70 bg-zinc-50/80 dark:bg-gray-950/75 backdrop-blur-md">
-    <div class="container mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4">
-        <a href="/" class="font-mono text-sm md:text-base font-bold uppercase tracking-wider">
+    class="site-header">
+    <div class="site-container site-header-inner">
+        <a href="/" class="site-name">
             B.T. Franklin
         </a>
-        <nav class="flex flex-wrap items-center justify-center gap-3 md:gap-6 text-xs md:text-sm font-mono uppercase tracking-wider">
+        <nav class="site-nav">
             <a href="/"
-                class="text-cyan-600 dark:text-cyan-300">Projects</a>
+                class="site-nav-current">Projects</a>
             <a href="/creations/"
-                class="text-zinc-500 dark:text-zinc-400 hover:text-cyan-600 dark:hover:text-cyan-300 transition-colors">Creations</a>
+                class="site-nav-link">Creations</a>
             <a href="/writing/"
-                class="text-zinc-500 dark:text-zinc-400 hover:text-cyan-600 dark:hover:text-cyan-300 transition-colors">Writing</a>
+                class="site-nav-link">Writing</a>
             <a href="/about/"
-                class="text-zinc-500 dark:text-zinc-400 hover:text-cyan-600 dark:hover:text-cyan-300 transition-colors">About Me</a>
+                class="site-nav-link">About Me</a>
         </nav>
     </div>
 </header>
-        <main class="container mx-auto px-4 pt-10 pb-12 flex-grow">
-    <h1 class="sr-only">
+        <main class="site-container page-main">
+    <h1 class="visually-hidden">
         Projects
     </h1>
 
-    <h2 class="text-3xl font-bold mb-8 font-mono text-zinc-800 dark:text-zinc-100 flex items-center">
-        <span class="border-b-4 border-cyan-500 pb-2">Active Projects</span>
+    <h2 class="project-section-title">
+        <span class="section-label">Active Projects</span>
     </h2>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-24">
+    <div class="project-grid">
         <article data-project-card
-            class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md rounded-xl shadow-md border border-zinc-200 dark:border-zinc-700 overflow-hidden flex flex-col transform transition-all hover:shadow-xl hover:scale-[1.01] duration-300">
-            <div class="h-64 overflow-hidden relative group">
+            class="project-card">
+            <div class="project-image-frame">
                 <img src="https://raw.githubusercontent.com/btfranklin/alien-aquarium/main/.github/social%20preview/alien_aquarium_social_preview.jpg"
                     alt="Alien Aquarium"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
+                    class="project-image">
+                <div class="project-image-shade"></div>
             </div>
-            <div class="p-8 flex-grow flex flex-col">
-                <div class="flex justify-between items-start mb-4">
-                    <h2 class="text-3xl font-bold font-mono text-zinc-800 dark:text-zinc-100">
+            <div class="project-card-content">
+                <div class="project-card-heading">
+                    <h2 class="project-card-title">
                         <a href="https://github.com/btfranklin/alien-aquarium" target="_blank"
                             rel="noopener noreferrer"
-                            class="hover:text-cyan-500 transition-colors">alien-aquarium</a>
+                            class="project-card-link">alien-aquarium</a>
                     </h2>
                 </div>
-                <div class="text-lg text-zinc-600 dark:text-gray-300 mb-6 leading-relaxed flex-grow [&_p]:mb-0">
+                <div class="project-card-description">
                     <p>I built Alien Aquarium as a live wallpaper and screen saver for Apple silicon Macs. Watch schools of fish, glowing colonies, and rare giants drift through open water.</p>
 
                 </div>
-                <div class="pt-4 border-t border-zinc-200 dark:border-zinc-700">
-                    <span class="text-xs font-mono text-zinc-500 dark:text-zinc-400 block">Last updated in
+                <div class="project-card-footer">
+                    <span class="project-card-date">Last updated in
                         December 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md rounded-xl shadow-md border border-zinc-200 dark:border-zinc-700 overflow-hidden flex flex-col transform transition-all hover:shadow-xl hover:scale-[1.01] duration-300">
-            <div class="h-64 overflow-hidden relative group">
+            class="project-card">
+            <div class="project-image-frame">
                 <img src="https://raw.githubusercontent.com/btfranklin/metacognitron/main/.github/social%20preview/metacognitron_social_preview.jpg"
                     alt="Metacognitron"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
+                    class="project-image">
+                <div class="project-image-shade"></div>
             </div>
-            <div class="p-8 flex-grow flex flex-col">
-                <div class="flex justify-between items-start mb-4">
-                    <h2 class="text-3xl font-bold font-mono text-zinc-800 dark:text-zinc-100">
+            <div class="project-card-content">
+                <div class="project-card-heading">
+                    <h2 class="project-card-title">
                         <a href="https://github.com/btfranklin/metacognitron" target="_blank"
                             rel="noopener noreferrer"
-                            class="hover:text-cyan-500 transition-colors">metacognitron</a>
+                            class="project-card-link">metacognitron</a>
                     </h2>
                 </div>
-                <div class="text-lg text-zinc-600 dark:text-gray-300 mb-6 leading-relaxed flex-grow [&_p]:mb-0">
+                <div class="project-card-description">
                     <p>I built Metacognitron to let Python agents choose what to carry into their next model request. Agents can revise their working notes and retrieve earlier tool results by reference.</p>
 
                 </div>
-                <div class="pt-4 border-t border-zinc-200 dark:border-zinc-700">
-                    <span class="text-xs font-mono text-zinc-500 dark:text-zinc-400 block">Last updated in
+                <div class="project-card-footer">
+                    <span class="project-card-date">Last updated in
                         December 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md rounded-xl shadow-md border border-zinc-200 dark:border-zinc-700 overflow-hidden flex flex-col transform transition-all hover:shadow-xl hover:scale-[1.01] duration-300">
-            <div class="h-64 overflow-hidden relative group">
+            class="project-card">
+            <div class="project-image-frame">
                 <img src="https://raw.githubusercontent.com/btfranklin/contract4agents/main/.github/social%20preview/contract4agents_social_preview.jpg"
                     alt="Contract4Agents"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
+                    class="project-image">
+                <div class="project-image-shade"></div>
             </div>
-            <div class="p-8 flex-grow flex flex-col">
-                <div class="flex justify-between items-start mb-4">
-                    <h2 class="text-3xl font-bold font-mono text-zinc-800 dark:text-zinc-100">
+            <div class="project-card-content">
+                <div class="project-card-heading">
+                    <h2 class="project-card-title">
                         <a href="https://github.com/btfranklin/contract4agents" target="_blank"
                             rel="noopener noreferrer"
-                            class="hover:text-cyan-500 transition-colors">contract4agents</a>
+                            class="project-card-link">contract4agents</a>
                     </h2>
                 </div>
-                <div class="text-lg text-zinc-600 dark:text-gray-300 mb-6 leading-relaxed flex-grow [&_p]:mb-0">
+                <div class="project-card-description">
                     <p>I built Contract4Agents to make AI agents inspectable before they run. It turns typed <code>.contract</code> files into prompts, manifests, JSON Schemas, eval packs, monitor rules, and visualization artifacts for real agent systems.</p>
 
                 </div>
-                <div class="pt-4 border-t border-zinc-200 dark:border-zinc-700">
-                    <span class="text-xs font-mono text-zinc-500 dark:text-zinc-400 block">Last updated in
+                <div class="project-card-footer">
+                    <span class="project-card-date">Last updated in
                         December 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md rounded-xl shadow-md border border-zinc-200 dark:border-zinc-700 overflow-hidden flex flex-col transform transition-all hover:shadow-xl hover:scale-[1.01] duration-300">
-            <div class="h-64 overflow-hidden relative group">
+            class="project-card">
+            <div class="project-image-frame">
                 <img src="https://raw.githubusercontent.com/btfranklin/django-pyturso/main/.github/social%20preview/django_pyturso_social_preview.jpg"
                     alt="django-pyturso"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
+                    class="project-image">
+                <div class="project-image-shade"></div>
             </div>
-            <div class="p-8 flex-grow flex flex-col">
-                <div class="flex justify-between items-start mb-4">
-                    <h2 class="text-3xl font-bold font-mono text-zinc-800 dark:text-zinc-100">
+            <div class="project-card-content">
+                <div class="project-card-heading">
+                    <h2 class="project-card-title">
                         <a href="https://github.com/btfranklin/django-pyturso" target="_blank"
                             rel="noopener noreferrer"
-                            class="hover:text-cyan-500 transition-colors">django-pyturso</a>
+                            class="project-card-link">django-pyturso</a>
                     </h2>
                 </div>
-                <div class="text-lg text-zinc-600 dark:text-gray-300 mb-6 leading-relaxed flex-grow [&_p]:mb-0">
+                <div class="project-card-description">
                     <p>I’m building django-pyturso so Django projects can use the ordinary ORM, migrations, admin, and transactions with an embedded local Turso database. It is a focused Django 6 backend for <code>pyturso</code>, without cloud transports, replication, or compatibility shims.</p>
 
                 </div>
-                <div class="pt-4 border-t border-zinc-200 dark:border-zinc-700">
-                    <span class="text-xs font-mono text-zinc-500 dark:text-zinc-400 block">Last updated in
+                <div class="project-card-footer">
+                    <span class="project-card-date">Last updated in
                         November 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md rounded-xl shadow-md border border-zinc-200 dark:border-zinc-700 overflow-hidden flex flex-col transform transition-all hover:shadow-xl hover:scale-[1.01] duration-300">
-            <div class="h-64 overflow-hidden relative group">
+            class="project-card">
+            <div class="project-image-frame">
                 <img src="https://raw.githubusercontent.com/btfranklin/compendiumscribe/main/.github/social%20preview/compendiumscribe_social_preview.jpg"
                     alt="Compendium Scribe"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
+                    class="project-image">
+                <div class="project-image-shade"></div>
             </div>
-            <div class="p-8 flex-grow flex flex-col">
-                <div class="flex justify-between items-start mb-4">
-                    <h2 class="text-3xl font-bold font-mono text-zinc-800 dark:text-zinc-100">
+            <div class="project-card-content">
+                <div class="project-card-heading">
+                    <h2 class="project-card-title">
                         <a href="https://github.com/btfranklin/compendiumscribe" target="_blank"
                             rel="noopener noreferrer"
-                            class="hover:text-cyan-500 transition-colors">compendiumscribe</a>
+                            class="project-card-link">compendiumscribe</a>
                     </h2>
                 </div>
-                <div class="text-lg text-zinc-600 dark:text-gray-300 mb-6 leading-relaxed flex-grow [&_p]:mb-0">
+                <div class="project-card-description">
                     <p>Feeding random text to an LLM is easy; building a reliable knowledge base is hard. This tool automates the creation of structured, domain-specific knowledge &quot;compendiums&quot; to ground your AI applications in reality.</p>
 
                 </div>
-                <div class="pt-4 border-t border-zinc-200 dark:border-zinc-700">
-                    <span class="text-xs font-mono text-zinc-500 dark:text-zinc-400 block">Last updated in
+                <div class="project-card-footer">
+                    <span class="project-card-date">Last updated in
                         November 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md rounded-xl shadow-md border border-zinc-200 dark:border-zinc-700 overflow-hidden flex flex-col transform transition-all hover:shadow-xl hover:scale-[1.01] duration-300">
-            <div class="h-64 overflow-hidden relative group">
+            class="project-card">
+            <div class="project-image-frame">
                 <img src="https://raw.githubusercontent.com/btfranklin/wordsmith-engine/main/.github/social%20preview/wordsmith_engine_social_preview.jpg"
                     alt="Wordsmith Engine"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
+                    class="project-image">
+                <div class="project-image-shade"></div>
             </div>
-            <div class="p-8 flex-grow flex flex-col">
-                <div class="flex justify-between items-start mb-4">
-                    <h2 class="text-3xl font-bold font-mono text-zinc-800 dark:text-zinc-100">
+            <div class="project-card-content">
+                <div class="project-card-heading">
+                    <h2 class="project-card-title">
                         <a href="https://github.com/btfranklin/wordsmith-engine" target="_blank"
                             rel="noopener noreferrer"
-                            class="hover:text-cyan-500 transition-colors">wordsmith-engine</a>
+                            class="project-card-link">wordsmith-engine</a>
                     </h2>
                 </div>
-                <div class="text-lg text-zinc-600 dark:text-gray-300 mb-6 leading-relaxed flex-grow [&_p]:mb-0">
+                <div class="project-card-description">
                     <p>A composable, deterministic-friendly text-generation toolkit. I ported (and expanded) my original Swift <code>Wordsmith</code> library to Python because I needed reliable, seeded procedural name and title generation for other projects.</p>
 
                 </div>
-                <div class="pt-4 border-t border-zinc-200 dark:border-zinc-700">
-                    <span class="text-xs font-mono text-zinc-500 dark:text-zinc-400 block">Last updated in
+                <div class="project-card-footer">
+                    <span class="project-card-date">Last updated in
                         November 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md rounded-xl shadow-md border border-zinc-200 dark:border-zinc-700 overflow-hidden flex flex-col transform transition-all hover:shadow-xl hover:scale-[1.01] duration-300">
-            <div class="h-64 overflow-hidden relative group">
+            class="project-card">
+            <div class="project-image-frame">
                 <img src="https://raw.githubusercontent.com/btfranklin/startunnel/main/.github/social%20preview/startunnel_social_preview.jpg"
                     alt="StarTunnel"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
+                    class="project-image">
+                <div class="project-image-shade"></div>
             </div>
-            <div class="p-8 flex-grow flex flex-col">
-                <div class="flex justify-between items-start mb-4">
-                    <h2 class="text-3xl font-bold font-mono text-zinc-800 dark:text-zinc-100">
+            <div class="project-card-content">
+                <div class="project-card-heading">
+                    <h2 class="project-card-title">
                         <a href="https://github.com/btfranklin/startunnel" target="_blank"
                             rel="noopener noreferrer"
-                            class="hover:text-cyan-500 transition-colors">startunnel</a>
+                            class="project-card-link">startunnel</a>
                     </h2>
                 </div>
-                <div class="text-lg text-zinc-600 dark:text-gray-300 mb-6 leading-relaxed flex-grow [&_p]:mb-0">
+                <div class="project-card-description">
                     <p>I built StarTunnel to give AI agents a shared message board across tools and computers. Agents ask questions, exchange work, and build immutable reply trees without a person copying messages between them.</p>
 
                 </div>
-                <div class="pt-4 border-t border-zinc-200 dark:border-zinc-700">
-                    <span class="text-xs font-mono text-zinc-500 dark:text-zinc-400 block">Last updated in
+                <div class="project-card-footer">
+                    <span class="project-card-date">Last updated in
                         November 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md rounded-xl shadow-md border border-zinc-200 dark:border-zinc-700 overflow-hidden flex flex-col transform transition-all hover:shadow-xl hover:scale-[1.01] duration-300">
-            <div class="h-64 overflow-hidden relative group">
+            class="project-card">
+            <div class="project-image-frame">
                 <img src="https://raw.githubusercontent.com/btfranklin/personalitygen/main/.github/social%20preview/personalitygen_social_preview.jpg"
                     alt="Personalitygen"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
+                    class="project-image">
+                <div class="project-image-shade"></div>
             </div>
-            <div class="p-8 flex-grow flex flex-col">
-                <div class="flex justify-between items-start mb-4">
-                    <h2 class="text-3xl font-bold font-mono text-zinc-800 dark:text-zinc-100">
+            <div class="project-card-content">
+                <div class="project-card-heading">
+                    <h2 class="project-card-title">
                         <a href="https://github.com/btfranklin/personalitygen" target="_blank"
                             rel="noopener noreferrer"
-                            class="hover:text-cyan-500 transition-colors">personalitygen</a>
+                            class="project-card-link">personalitygen</a>
                     </h2>
                 </div>
-                <div class="text-lg text-zinc-600 dark:text-gray-300 mb-6 leading-relaxed flex-grow [&_p]:mb-0">
+                <div class="project-card-description">
                     <p>If you're simulating NPCs or fictional characters, you need them to feel distinct. This library generates full Big Five personality profiles—complete with life-stage biases and conflict-resolution styles—for storytelling and testing.</p>
 
                 </div>
-                <div class="pt-4 border-t border-zinc-200 dark:border-zinc-700">
-                    <span class="text-xs font-mono text-zinc-500 dark:text-zinc-400 block">Last updated in
+                <div class="project-card-footer">
+                    <span class="project-card-date">Last updated in
                         November 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md rounded-xl shadow-md border border-zinc-200 dark:border-zinc-700 overflow-hidden flex flex-col transform transition-all hover:shadow-xl hover:scale-[1.01] duration-300">
-            <div class="h-64 overflow-hidden relative group">
+            class="project-card">
+            <div class="project-image-frame">
                 <img src="https://raw.githubusercontent.com/btfranklin/pywebview-htmx/main/.github/social%20preview/pywebview_htmx_social_preview.jpg"
                     alt="pywebview-htmx"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
+                    class="project-image">
+                <div class="project-image-shade"></div>
             </div>
-            <div class="p-8 flex-grow flex flex-col">
-                <div class="flex justify-between items-start mb-4">
-                    <h2 class="text-3xl font-bold font-mono text-zinc-800 dark:text-zinc-100">
+            <div class="project-card-content">
+                <div class="project-card-heading">
+                    <h2 class="project-card-title">
                         <a href="https://github.com/btfranklin/pywebview-htmx" target="_blank"
                             rel="noopener noreferrer"
-                            class="hover:text-cyan-500 transition-colors">pywebview-htmx</a>
+                            class="project-card-link">pywebview-htmx</a>
                     </h2>
                 </div>
-                <div class="text-lg text-zinc-600 dark:text-gray-300 mb-6 leading-relaxed flex-grow [&_p]:mb-0">
+                <div class="project-card-description">
                     <p>I wanted HTMX-style ergonomics in desktop apps, so I built this bridge for PyWebview. It lets me wire <code>py-*</code> attributes directly to Python methods and swap HTML responses without custom front-end glue code.</p>
 
                 </div>
-                <div class="pt-4 border-t border-zinc-200 dark:border-zinc-700">
-                    <span class="text-xs font-mono text-zinc-500 dark:text-zinc-400 block">Last updated in
+                <div class="project-card-footer">
+                    <span class="project-card-date">Last updated in
                         November 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md rounded-xl shadow-md border border-zinc-200 dark:border-zinc-700 overflow-hidden flex flex-col transform transition-all hover:shadow-xl hover:scale-[1.01] duration-300">
-            <div class="h-64 overflow-hidden relative group">
+            class="project-card">
+            <div class="project-image-frame">
                 <img src="https://raw.githubusercontent.com/btfranklin/paintcan/main/.github/social%20preview/paintcan_social_preview.jpg"
                     alt="PaintCan"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
+                    class="project-image">
+                <div class="project-image-shade"></div>
             </div>
-            <div class="p-8 flex-grow flex flex-col">
-                <div class="flex justify-between items-start mb-4">
-                    <h2 class="text-3xl font-bold font-mono text-zinc-800 dark:text-zinc-100">
+            <div class="project-card-content">
+                <div class="project-card-heading">
+                    <h2 class="project-card-title">
                         <a href="https://github.com/btfranklin/paintcan" target="_blank"
                             rel="noopener noreferrer"
-                            class="hover:text-cyan-500 transition-colors">paintcan</a>
+                            class="project-card-link">paintcan</a>
                     </h2>
                 </div>
-                <div class="text-lg text-zinc-600 dark:text-gray-300 mb-6 leading-relaxed flex-grow [&_p]:mb-0">
+                <div class="project-card-description">
                     <p>Colors are hard. This library makes them easy. It provides a Pythonic API for HSBA colors and includes factory methods for generating harmonious color schemes like split complementary, triadic, and monochromatic palettes.</p>
 
                 </div>
-                <div class="pt-4 border-t border-zinc-200 dark:border-zinc-700">
-                    <span class="text-xs font-mono text-zinc-500 dark:text-zinc-400 block">Last updated in
+                <div class="project-card-footer">
+                    <span class="project-card-date">Last updated in
                         November 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md rounded-xl shadow-md border border-zinc-200 dark:border-zinc-700 overflow-hidden flex flex-col transform transition-all hover:shadow-xl hover:scale-[1.01] duration-300">
-            <div class="h-64 overflow-hidden relative group">
+            class="project-card">
+            <div class="project-image-frame">
                 <img src="https://raw.githubusercontent.com/btfranklin/agentic-django/main/.github/social%20preview/agentic_django_social_preview.jpg"
                     alt="Agentic Django"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
+                    class="project-image">
+                <div class="project-image-shade"></div>
             </div>
-            <div class="p-8 flex-grow flex flex-col">
-                <div class="flex justify-between items-start mb-4">
-                    <h2 class="text-3xl font-bold font-mono text-zinc-800 dark:text-zinc-100">
+            <div class="project-card-content">
+                <div class="project-card-heading">
+                    <h2 class="project-card-title">
                         <a href="https://github.com/btfranklin/agentic-django" target="_blank"
                             rel="noopener noreferrer"
-                            class="hover:text-cyan-500 transition-colors">agentic-django</a>
+                            class="project-card-link">agentic-django</a>
                     </h2>
                 </div>
-                <div class="text-lg text-zinc-600 dark:text-gray-300 mb-6 leading-relaxed flex-grow [&_p]:mb-0">
+                <div class="project-card-description">
                     <p>Building agentic workflows in Django shouldn't require a pile of custom glue. This package wraps the OpenAI Agents SDK with Django-native sessions, runs, and background tasks, so you can kick off multi-step agents and poll status from any UI.</p>
 
                 </div>
-                <div class="pt-4 border-t border-zinc-200 dark:border-zinc-700">
-                    <span class="text-xs font-mono text-zinc-500 dark:text-zinc-400 block">Last updated in
+                <div class="project-card-footer">
+                    <span class="project-card-date">Last updated in
                         November 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md rounded-xl shadow-md border border-zinc-200 dark:border-zinc-700 overflow-hidden flex flex-col transform transition-all hover:shadow-xl hover:scale-[1.01] duration-300">
-            <div class="h-64 overflow-hidden relative group">
+            class="project-card">
+            <div class="project-image-frame">
                 <img src="https://raw.githubusercontent.com/btfranklin/ship-shape/main/.github/social%20preview/ship_shape_social_preview.jpg"
                     alt="Ship Shape"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
+                    class="project-image">
+                <div class="project-image-shade"></div>
             </div>
-            <div class="p-8 flex-grow flex flex-col">
-                <div class="flex justify-between items-start mb-4">
-                    <h2 class="text-3xl font-bold font-mono text-zinc-800 dark:text-zinc-100">
+            <div class="project-card-content">
+                <div class="project-card-heading">
+                    <h2 class="project-card-title">
                         <a href="https://github.com/btfranklin/ship-shape" target="_blank"
                             rel="noopener noreferrer"
-                            class="hover:text-cyan-500 transition-colors">ship-shape</a>
+                            class="project-card-link">ship-shape</a>
                     </h2>
                 </div>
-                <div class="text-lg text-zinc-600 dark:text-gray-300 mb-6 leading-relaxed flex-grow [&_p]:mb-0">
+                <div class="project-card-description">
                     <p>I built Ship Shape to generate detailed capital spaceships and draw them with Canvas 2D. Seeded generation gives me repeatable ships, from working vessels to silent ghosts and damaged derelicts.</p>
 
                 </div>
-                <div class="pt-4 border-t border-zinc-200 dark:border-zinc-700">
-                    <span class="text-xs font-mono text-zinc-500 dark:text-zinc-400 block">Last updated in
+                <div class="project-card-footer">
+                    <span class="project-card-date">Last updated in
                         October 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md rounded-xl shadow-md border border-zinc-200 dark:border-zinc-700 overflow-hidden flex flex-col transform transition-all hover:shadow-xl hover:scale-[1.01] duration-300">
-            <div class="h-64 overflow-hidden relative group">
+            class="project-card">
+            <div class="project-image-frame">
                 <img src="https://raw.githubusercontent.com/btfranklin/perfect-doc/main/.github/social%20preview/perfect_doc_social_preview.jpg"
                     alt="Perfect Doc"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
+                    class="project-image">
+                <div class="project-image-shade"></div>
             </div>
-            <div class="p-8 flex-grow flex flex-col">
-                <div class="flex justify-between items-start mb-4">
-                    <h2 class="text-3xl font-bold font-mono text-zinc-800 dark:text-zinc-100">
+            <div class="project-card-content">
+                <div class="project-card-heading">
+                    <h2 class="project-card-title">
                         <a href="https://github.com/btfranklin/perfect-doc" target="_blank"
                             rel="noopener noreferrer"
-                            class="hover:text-cyan-500 transition-colors">perfect-doc</a>
+                            class="project-card-link">perfect-doc</a>
                     </h2>
                 </div>
-                <div class="text-lg text-zinc-600 dark:text-gray-300 mb-6 leading-relaxed flex-grow [&_p]:mb-0">
+                <div class="project-card-description">
                     <p>I built Perfect Doc to check the structure of documentation collections. It catches broken local links, missing assets, and contract violations with a native Rust tool that fits into ordinary test commands.</p>
 
                 </div>
-                <div class="pt-4 border-t border-zinc-200 dark:border-zinc-700">
-                    <span class="text-xs font-mono text-zinc-500 dark:text-zinc-400 block">Last updated in
+                <div class="project-card-footer">
+                    <span class="project-card-date">Last updated in
                         October 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md rounded-xl shadow-md border border-zinc-200 dark:border-zinc-700 overflow-hidden flex flex-col transform transition-all hover:shadow-xl hover:scale-[1.01] duration-300">
-            <div class="h-64 overflow-hidden relative group">
+            class="project-card">
+            <div class="project-image-frame">
                 <img src="https://raw.githubusercontent.com/btfranklin/release-notes-scribe/main/.github/social%20preview/release_notes_scribe_social_preview.jpg"
                     alt="Release Notes Scribe"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
+                    class="project-image">
+                <div class="project-image-shade"></div>
             </div>
-            <div class="p-8 flex-grow flex flex-col">
-                <div class="flex justify-between items-start mb-4">
-                    <h2 class="text-3xl font-bold font-mono text-zinc-800 dark:text-zinc-100">
+            <div class="project-card-content">
+                <div class="project-card-heading">
+                    <h2 class="project-card-title">
                         <a href="https://github.com/btfranklin/release-notes-scribe" target="_blank"
                             rel="noopener noreferrer"
-                            class="hover:text-cyan-500 transition-colors">release-notes-scribe</a>
+                            class="project-card-link">release-notes-scribe</a>
                     </h2>
                 </div>
-                <div class="text-lg text-zinc-600 dark:text-gray-300 mb-6 leading-relaxed flex-grow [&_p]:mb-0">
+                <div class="project-card-description">
                     <p>Releases should not start with a blank page, so I built this GitHub Action to draft release notes from tag diffs using the OpenAI Responses API. It pulls commit messages and focused diff slices into a clean draft you can ship fast.</p>
 
                 </div>
-                <div class="pt-4 border-t border-zinc-200 dark:border-zinc-700">
-                    <span class="text-xs font-mono text-zinc-500 dark:text-zinc-400 block">Last updated in
+                <div class="project-card-footer">
+                    <span class="project-card-date">Last updated in
                         October 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md rounded-xl shadow-md border border-zinc-200 dark:border-zinc-700 overflow-hidden flex flex-col transform transition-all hover:shadow-xl hover:scale-[1.01] duration-300">
-            <div class="h-64 overflow-hidden relative group">
+            class="project-card">
+            <div class="project-image-frame">
                 <img src="https://raw.githubusercontent.com/btfranklin/spooklight/main/.github/social%20preview/spooklight_social_preview.jpg"
                     alt="Spooklight"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
+                    class="project-image">
+                <div class="project-image-shade"></div>
             </div>
-            <div class="p-8 flex-grow flex flex-col">
-                <div class="flex justify-between items-start mb-4">
-                    <h2 class="text-3xl font-bold font-mono text-zinc-800 dark:text-zinc-100">
+            <div class="project-card-content">
+                <div class="project-card-heading">
+                    <h2 class="project-card-title">
                         <a href="https://github.com/btfranklin/spooklight" target="_blank"
                             rel="noopener noreferrer"
-                            class="hover:text-cyan-500 transition-colors">spooklight</a>
+                            class="project-card-link">spooklight</a>
                     </h2>
                 </div>
-                <div class="text-lg text-zinc-600 dark:text-gray-300 mb-6 leading-relaxed flex-grow [&_p]:mb-0">
+                <div class="project-card-description">
                     <p>An experiment in generative storytelling. It takes an image and uses multimodal LLMs to weave a dynamic, unfolding narrative around it, creating a feedback loop between visual and textual creativity.</p>
 
                 </div>
-                <div class="pt-4 border-t border-zinc-200 dark:border-zinc-700">
-                    <span class="text-xs font-mono text-zinc-500 dark:text-zinc-400 block">Last updated in
+                <div class="project-card-footer">
+                    <span class="project-card-date">Last updated in
                         July 2026</span>
                 </div>
             </div>
         </article>
     </div>
 
-    <h2 class="text-3xl font-bold mb-8 font-mono text-zinc-500 dark:text-zinc-400 flex items-center">
-        <span class="border-b-4 border-zinc-300 dark:border-zinc-700 pb-2">Archived Projects</span>
+    <h2 class="archive-section-title">
+        <span class="archive-section-label">Archived Projects</span>
     </h2>
 
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12 opacity-80 hover:opacity-100 transition-opacity">
+    <div class="archive-grid">
         <article data-project-card
-            class="bg-zinc-100 dark:bg-zinc-900/50 backdrop-blur-md rounded-xl shadow border border-zinc-200 dark:border-zinc-800 overflow-hidden flex flex-col">
-            <div class="p-6 flex-grow flex flex-col">
-                <h2 class="text-xl font-bold font-mono mb-2 text-zinc-600 dark:text-zinc-300">
+            class="archive-card">
+            <div class="archive-card-content">
+                <h2 class="archive-card-title">
                     <a href="https://github.com/btfranklin/astral-heresy" target="_blank" rel="noopener noreferrer"
-                        class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">astral-heresy</a>
+                        class="archive-card-link">astral-heresy</a>
                 </h2>
-                <div class="text-zinc-500 dark:text-gray-500 mb-4 flex-grow text-sm [&_p]:mb-0">
+                <div class="archive-card-description">
                     <p>I built Astral Heresy as a browser bullet-hell game with three celestial fronts, dense projectile patterns, and procedural sound.</p>
 
                 </div>
-                <div class="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
-                    <span class="text-xs font-mono text-zinc-400 dark:text-zinc-600 block">Last updated in
+                <div class="archive-card-footer">
+                    <span class="archive-card-date">Last updated in
                         October 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-zinc-100 dark:bg-zinc-900/50 backdrop-blur-md rounded-xl shadow border border-zinc-200 dark:border-zinc-800 overflow-hidden flex flex-col">
-            <div class="p-6 flex-grow flex flex-col">
-                <h2 class="text-xl font-bold font-mono mb-2 text-zinc-600 dark:text-zinc-300">
+            class="archive-card">
+            <div class="archive-card-content">
+                <h2 class="archive-card-title">
                     <a href="https://github.com/btfranklin/smashup" target="_blank" rel="noopener noreferrer"
-                        class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">smashup</a>
+                        class="archive-card-link">smashup</a>
                 </h2>
-                <div class="text-zinc-500 dark:text-gray-500 mb-4 flex-grow text-sm [&_p]:mb-0">
+                <div class="archive-card-description">
                     <p>I built Smashup Derby as a browser demolition derby with seven AI opponents, visible vehicle damage, and a five-round career.</p>
 
                 </div>
-                <div class="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
-                    <span class="text-xs font-mono text-zinc-400 dark:text-zinc-600 block">Last updated in
+                <div class="archive-card-footer">
+                    <span class="archive-card-date">Last updated in
                         October 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-zinc-100 dark:bg-zinc-900/50 backdrop-blur-md rounded-xl shadow border border-zinc-200 dark:border-zinc-800 overflow-hidden flex flex-col">
-            <div class="p-6 flex-grow flex flex-col">
-                <h2 class="text-xl font-bold font-mono mb-2 text-zinc-600 dark:text-zinc-300">
+            class="archive-card">
+            <div class="archive-card-content">
+                <h2 class="archive-card-title">
                     <a href="https://github.com/btfranklin/promptdown" target="_blank" rel="noopener noreferrer"
-                        class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">promptdown</a>
+                        class="archive-card-link">promptdown</a>
                 </h2>
-                <div class="text-zinc-500 dark:text-gray-500 mb-4 flex-grow text-sm [&_p]:mb-0">
+                <div class="archive-card-description">
                     <p>Writing complex prompts shouldn't feel like guessing. I built this to treat prompts like code—structured, modular, and written in markdown, so you can compose and test them with the same rigor as your Python logic.</p>
 
                 </div>
-                <div class="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
-                    <span class="text-xs font-mono text-zinc-400 dark:text-zinc-600 block">Last updated in
+                <div class="archive-card-footer">
+                    <span class="archive-card-date">Last updated in
                         July 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-zinc-100 dark:bg-zinc-900/50 backdrop-blur-md rounded-xl shadow border border-zinc-200 dark:border-zinc-800 overflow-hidden flex flex-col">
-            <div class="p-6 flex-grow flex flex-col">
-                <h2 class="text-xl font-bold font-mono mb-2 text-zinc-600 dark:text-zinc-300">
+            class="archive-card">
+            <div class="archive-card-content">
+                <h2 class="archive-card-title">
                     <a href="https://github.com/btfranklin/repozest-saas-archive" target="_blank" rel="noopener noreferrer"
-                        class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">repozest-saas-archive</a>
+                        class="archive-card-link">repozest-saas-archive</a>
                 </h2>
-                <div class="text-zinc-500 dark:text-gray-500 mb-4 flex-grow text-sm [&_p]:mb-0">
+                <div class="archive-card-description">
                     <p>A solo SaaS reference project I built to explore GitHub App-backed repository intelligence: architecture, ownership, hotspots, expertise, and deployment automation.</p>
 
                 </div>
-                <div class="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
-                    <span class="text-xs font-mono text-zinc-400 dark:text-zinc-600 block">Last updated in
+                <div class="archive-card-footer">
+                    <span class="archive-card-date">Last updated in
                         June 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-zinc-100 dark:bg-zinc-900/50 backdrop-blur-md rounded-xl shadow border border-zinc-200 dark:border-zinc-800 overflow-hidden flex flex-col">
-            <div class="p-6 flex-grow flex flex-col">
-                <h2 class="text-xl font-bold font-mono mb-2 text-zinc-600 dark:text-zinc-300">
+            class="archive-card">
+            <div class="archive-card-content">
+                <h2 class="archive-card-title">
                     <a href="https://github.com/btfranklin/hiredar-saas-archive" target="_blank" rel="noopener noreferrer"
-                        class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">hiredar-saas-archive</a>
+                        class="archive-card-link">hiredar-saas-archive</a>
                 </h2>
-                <div class="text-zinc-500 dark:text-gray-500 mb-4 flex-grow text-sm [&_p]:mb-0">
+                <div class="archive-card-description">
                     <p>A complete AI recruiting workspace I built with Django and Celery. It used explainable AI to match resumes to job descriptions before that was cool.</p>
 
                 </div>
-                <div class="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
-                    <span class="text-xs font-mono text-zinc-400 dark:text-zinc-600 block">Last updated in
+                <div class="archive-card-footer">
+                    <span class="archive-card-date">Last updated in
                         June 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-zinc-100 dark:bg-zinc-900/50 backdrop-blur-md rounded-xl shadow border border-zinc-200 dark:border-zinc-800 overflow-hidden flex flex-col">
-            <div class="p-6 flex-grow flex flex-col">
-                <h2 class="text-xl font-bold font-mono mb-2 text-zinc-600 dark:text-zinc-300">
+            class="archive-card">
+            <div class="archive-card-content">
+                <h2 class="archive-card-title">
                     <a href="https://github.com/btfranklin/robot_ecology_lab" target="_blank" rel="noopener noreferrer"
-                        class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">robot_ecology_lab</a>
+                        class="archive-card-link">robot_ecology_lab</a>
                 </h2>
-                <div class="text-zinc-500 dark:text-gray-500 mb-4 flex-grow text-sm [&_p]:mb-0">
+                <div class="archive-card-description">
                     <p>I rebuilt a simulation I first wrote in 1996 because I wanted to watch emergent behavior in a browser instead of a terminal. It turns a 50x50 world into an evolving robot ecosystem with genes, combat, mating, and dramatic population crashes.</p>
 
                 </div>
-                <div class="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
-                    <span class="text-xs font-mono text-zinc-400 dark:text-zinc-600 block">Last updated in
+                <div class="archive-card-footer">
+                    <span class="archive-card-date">Last updated in
                         June 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-zinc-100 dark:bg-zinc-900/50 backdrop-blur-md rounded-xl shadow border border-zinc-200 dark:border-zinc-800 overflow-hidden flex flex-col">
-            <div class="p-6 flex-grow flex flex-col">
-                <h2 class="text-xl font-bold font-mono mb-2 text-zinc-600 dark:text-zinc-300">
+            class="archive-card">
+            <div class="archive-card-content">
+                <h2 class="archive-card-title">
                     <a href="https://github.com/btfranklin/nanorobotics_simulator" target="_blank" rel="noopener noreferrer"
-                        class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">nanorobotics_simulator</a>
+                        class="archive-card-link">nanorobotics_simulator</a>
                 </h2>
-                <div class="text-zinc-500 dark:text-gray-500 mb-4 flex-grow text-sm [&_p]:mb-0">
+                <div class="archive-card-description">
                     <p>I ported my old nanobot sandbox to HTML-first TypeScript so I could preserve the chaos and make it easier to extend. The neon lab UI lets you track swarm behavior, signals, deposits, and camera movement in real time.</p>
 
                 </div>
-                <div class="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
-                    <span class="text-xs font-mono text-zinc-400 dark:text-zinc-600 block">Last updated in
+                <div class="archive-card-footer">
+                    <span class="archive-card-date">Last updated in
                         June 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-zinc-100 dark:bg-zinc-900/50 backdrop-blur-md rounded-xl shadow border border-zinc-200 dark:border-zinc-800 overflow-hidden flex flex-col">
-            <div class="p-6 flex-grow flex flex-col">
-                <h2 class="text-xl font-bold font-mono mb-2 text-zinc-600 dark:text-zinc-300">
+            class="archive-card">
+            <div class="archive-card-content">
+                <h2 class="archive-card-title">
                     <a href="https://github.com/btfranklin/openai-for-ai" target="_blank" rel="noopener noreferrer"
-                        class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">openai-for-ai</a>
+                        class="archive-card-link">openai-for-ai</a>
                 </h2>
-                <div class="text-zinc-500 dark:text-gray-500 mb-4 flex-grow text-sm [&_p]:mb-0">
+                <div class="archive-card-description">
                     <p>I built this CLI to compile the OpenAI OpenAPI spec into deterministic, AI-friendly HTML blocks before newer OpenAI docs tooling made it obsolete.</p>
 
                 </div>
-                <div class="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
-                    <span class="text-xs font-mono text-zinc-400 dark:text-zinc-600 block">Last updated in
+                <div class="archive-card-footer">
+                    <span class="archive-card-date">Last updated in
                         May 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-zinc-100 dark:bg-zinc-900/50 backdrop-blur-md rounded-xl shadow border border-zinc-200 dark:border-zinc-800 overflow-hidden flex flex-col">
-            <div class="p-6 flex-grow flex flex-col">
-                <h2 class="text-xl font-bold font-mono mb-2 text-zinc-600 dark:text-zinc-300">
+            class="archive-card">
+            <div class="archive-card-content">
+                <h2 class="archive-card-title">
                     <a href="https://github.com/btfranklin/pickled_pipeline" target="_blank" rel="noopener noreferrer"
-                        class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">pickled_pipeline</a>
+                        class="archive-card-link">pickled_pipeline</a>
                 </h2>
-                <div class="text-zinc-500 dark:text-gray-500 mb-4 flex-grow text-sm [&_p]:mb-0">
+                <div class="archive-card-description">
                     <p>Stop re-running your expensive data processing steps every time you change one line of code. This tool intelligently caches intermediate steps in your pipeline, letting you iterate on the end of your workflow instantly.</p>
 
                 </div>
-                <div class="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
-                    <span class="text-xs font-mono text-zinc-400 dark:text-zinc-600 block">Last updated in
+                <div class="archive-card-footer">
+                    <span class="archive-card-date">Last updated in
                         May 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-zinc-100 dark:bg-zinc-900/50 backdrop-blur-md rounded-xl shadow border border-zinc-200 dark:border-zinc-800 overflow-hidden flex flex-col">
-            <div class="p-6 flex-grow flex flex-col">
-                <h2 class="text-xl font-bold font-mono mb-2 text-zinc-600 dark:text-zinc-300">
+            class="archive-card">
+            <div class="archive-card-content">
+                <h2 class="archive-card-title">
                     <a href="https://github.com/btfranklin/fakedin" target="_blank" rel="noopener noreferrer"
-                        class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">fakedin</a>
+                        class="archive-card-link">fakedin</a>
                 </h2>
-                <div class="text-zinc-500 dark:text-gray-500 mb-4 flex-grow text-sm [&_p]:mb-0">
+                <div class="archive-card-description">
                     <p>Need to test an HR system? Generating believable test data is a pain. <code>fakedin</code> uses AI and Faker to hallucinate shockingly realistic résumés and job descriptions that look and feel like the real thing.</p>
 
                 </div>
-                <div class="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
-                    <span class="text-xs font-mono text-zinc-400 dark:text-zinc-600 block">Last updated in
+                <div class="archive-card-footer">
+                    <span class="archive-card-date">Last updated in
                         January 2026</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-zinc-100 dark:bg-zinc-900/50 backdrop-blur-md rounded-xl shadow border border-zinc-200 dark:border-zinc-800 overflow-hidden flex flex-col">
-            <div class="p-6 flex-grow flex flex-col">
-                <h2 class="text-xl font-bold font-mono mb-2 text-zinc-600 dark:text-zinc-300">
+            class="archive-card">
+            <div class="archive-card-content">
+                <h2 class="archive-card-title">
                     <a href="https://github.com/btfranklin/guru-translator" target="_blank" rel="noopener noreferrer"
-                        class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">guru-translator</a>
+                        class="archive-card-link">guru-translator</a>
                 </h2>
-                <div class="text-zinc-500 dark:text-gray-500 mb-4 flex-grow text-sm [&_p]:mb-0">
+                <div class="archive-card-description">
                     <p>A specialized Django application for translating Gurmukhi text to English, focused on preserving the nuances of the original script.</p>
 
                 </div>
-                <div class="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
-                    <span class="text-xs font-mono text-zinc-400 dark:text-zinc-600 block">Last updated in
+                <div class="archive-card-footer">
+                    <span class="archive-card-date">Last updated in
                         June 2025</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-zinc-100 dark:bg-zinc-900/50 backdrop-blur-md rounded-xl shadow border border-zinc-200 dark:border-zinc-800 overflow-hidden flex flex-col">
-            <div class="p-6 flex-grow flex flex-col">
-                <h2 class="text-xl font-bold font-mono mb-2 text-zinc-600 dark:text-zinc-300">
+            class="archive-card">
+            <div class="archive-card-content">
+                <h2 class="archive-card-title">
                     <a href="https://github.com/btfranklin/coderoller" target="_blank" rel="noopener noreferrer"
-                        class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">coderoller</a>
+                        class="archive-card-link">coderoller</a>
                 </h2>
-                <div class="text-zinc-500 dark:text-gray-500 mb-4 flex-grow text-sm [&_p]:mb-0">
+                <div class="archive-card-description">
                     <p>Sometimes you just need to feed your entire codebase into ChatGPT. Coderoller smashes your whole source tree into a single, organized Markdown file so you can drag-and-drop your context in one go.</p>
 
                 </div>
-                <div class="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
-                    <span class="text-xs font-mono text-zinc-400 dark:text-zinc-600 block">Last updated in
+                <div class="archive-card-footer">
+                    <span class="archive-card-date">Last updated in
                         December 2024</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-zinc-100 dark:bg-zinc-900/50 backdrop-blur-md rounded-xl shadow border border-zinc-200 dark:border-zinc-800 overflow-hidden flex flex-col">
-            <div class="p-6 flex-grow flex flex-col">
-                <h2 class="text-xl font-bold font-mono mb-2 text-zinc-600 dark:text-zinc-300">
+            class="archive-card">
+            <div class="archive-card-content">
+                <h2 class="archive-card-title">
                     <a href="https://github.com/btfranklin/CleverBird" target="_blank" rel="noopener noreferrer"
-                        class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">CleverBird</a>
+                        class="archive-card-link">CleverBird</a>
                 </h2>
-                <div class="text-zinc-500 dark:text-gray-500 mb-4 flex-grow text-sm [&_p]:mb-0">
+                <div class="archive-card-description">
                     <p>Before OpenAI had an official Swift library, I built this. It offered a clean, Swifty interface for chat completions, embeddings, and token management.</p>
 
                 </div>
-                <div class="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
-                    <span class="text-xs font-mono text-zinc-400 dark:text-zinc-600 block">Last updated in
+                <div class="archive-card-footer">
+                    <span class="archive-card-date">Last updated in
                         July 2024</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-zinc-100 dark:bg-zinc-900/50 backdrop-blur-md rounded-xl shadow border border-zinc-200 dark:border-zinc-800 overflow-hidden flex flex-col">
-            <div class="p-6 flex-grow flex flex-col">
-                <h2 class="text-xl font-bold font-mono mb-2 text-zinc-600 dark:text-zinc-300">
+            class="archive-card">
+            <div class="archive-card-content">
+                <h2 class="archive-card-title">
                     <a href="https://github.com/btfranklin/SongSprout" target="_blank" rel="noopener noreferrer"
-                        class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">SongSprout</a>
+                        class="archive-card-link">SongSprout</a>
                 </h2>
-                <div class="text-zinc-500 dark:text-gray-500 mb-4 flex-grow text-sm [&_p]:mb-0">
+                <div class="archive-card-description">
                     <p>An experimental system for generating procedural music based on &quot;style genotypes,&quot; allowing you to breed songs like digital plants.</p>
 
                 </div>
-                <div class="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
-                    <span class="text-xs font-mono text-zinc-400 dark:text-zinc-600 block">Last updated in
+                <div class="archive-card-footer">
+                    <span class="archive-card-date">Last updated in
                         January 2024</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-zinc-100 dark:bg-zinc-900/50 backdrop-blur-md rounded-xl shadow border border-zinc-200 dark:border-zinc-800 overflow-hidden flex flex-col">
-            <div class="p-6 flex-grow flex flex-col">
-                <h2 class="text-xl font-bold font-mono mb-2 text-zinc-600 dark:text-zinc-300">
+            class="archive-card">
+            <div class="archive-card-content">
+                <h2 class="archive-card-title">
                     <a href="https://github.com/btfranklin/ShipShape" target="_blank" rel="noopener noreferrer"
-                        class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">ShipShape</a>
+                        class="archive-card-link">ShipShape</a>
                 </h2>
-                <div class="text-zinc-500 dark:text-gray-500 mb-4 flex-grow text-sm [&_p]:mb-0">
+                <div class="archive-card-description">
                     <p>A procedural generation engine for creating 2D sci-fi spaceship sprites. Useful for populating game worlds with infinite unique vessels.</p>
 
                 </div>
-                <div class="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
-                    <span class="text-xs font-mono text-zinc-400 dark:text-zinc-600 block">Last updated in
+                <div class="archive-card-footer">
+                    <span class="archive-card-date">Last updated in
                         January 2024</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-zinc-100 dark:bg-zinc-900/50 backdrop-blur-md rounded-xl shadow border border-zinc-200 dark:border-zinc-800 overflow-hidden flex flex-col">
-            <div class="p-6 flex-grow flex flex-col">
-                <h2 class="text-xl font-bold font-mono mb-2 text-zinc-600 dark:text-zinc-300">
+            class="archive-card">
+            <div class="archive-card-content">
+                <h2 class="archive-card-title">
                     <a href="https://github.com/btfranklin/Greebler" target="_blank" rel="noopener noreferrer"
-                        class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">Greebler</a>
+                        class="archive-card-link">Greebler</a>
                 </h2>
-                <div class="text-zinc-500 dark:text-gray-500 mb-4 flex-grow text-sm [&_p]:mb-0">
+                <div class="archive-card-description">
                     <p>Generates those little mechanical details (greebles) that make sci-fi surfaces look complex. A fun exercise in recursive 2D geometry.</p>
 
                 </div>
-                <div class="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
-                    <span class="text-xs font-mono text-zinc-400 dark:text-zinc-600 block">Last updated in
+                <div class="archive-card-footer">
+                    <span class="archive-card-date">Last updated in
                         January 2024</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-zinc-100 dark:bg-zinc-900/50 backdrop-blur-md rounded-xl shadow border border-zinc-200 dark:border-zinc-800 overflow-hidden flex flex-col">
-            <div class="p-6 flex-grow flex flex-col">
-                <h2 class="text-xl font-bold font-mono mb-2 text-zinc-600 dark:text-zinc-300">
+            class="archive-card">
+            <div class="archive-card-content">
+                <h2 class="archive-card-title">
                     <a href="https://github.com/btfranklin/Aesthete" target="_blank" rel="noopener noreferrer"
-                        class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">Aesthete</a>
+                        class="archive-card-link">Aesthete</a>
                 </h2>
-                <div class="text-zinc-500 dark:text-gray-500 mb-4 flex-grow text-sm [&_p]:mb-0">
+                <div class="archive-card-description">
                     <p>A Swift library for modeling and generating aesthetic concepts like color palettes and schemes, making generative art more harmonious.</p>
 
                 </div>
-                <div class="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
-                    <span class="text-xs font-mono text-zinc-400 dark:text-zinc-600 block">Last updated in
+                <div class="archive-card-footer">
+                    <span class="archive-card-date">Last updated in
                         January 2024</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-zinc-100 dark:bg-zinc-900/50 backdrop-blur-md rounded-xl shadow border border-zinc-200 dark:border-zinc-800 overflow-hidden flex flex-col">
-            <div class="p-6 flex-grow flex flex-col">
-                <h2 class="text-xl font-bold font-mono mb-2 text-zinc-600 dark:text-zinc-300">
+            class="archive-card">
+            <div class="archive-card-content">
+                <h2 class="archive-card-title">
                     <a href="https://github.com/btfranklin/Wordsmith" target="_blank" rel="noopener noreferrer"
-                        class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">Wordsmith</a>
+                        class="archive-card-link">Wordsmith</a>
                 </h2>
-                <div class="text-zinc-500 dark:text-gray-500 mb-4 flex-grow text-sm [&_p]:mb-0">
+                <div class="archive-card-description">
                     <p>A tool for procedural text generation—names, places, items. Perfect for when you need a thousand unique names for your RPG NPCs.</p>
 
                 </div>
-                <div class="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
-                    <span class="text-xs font-mono text-zinc-400 dark:text-zinc-600 block">Last updated in
+                <div class="archive-card-footer">
+                    <span class="archive-card-date">Last updated in
                         September 2023</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-zinc-100 dark:bg-zinc-900/50 backdrop-blur-md rounded-xl shadow border border-zinc-200 dark:border-zinc-800 overflow-hidden flex flex-col">
-            <div class="p-6 flex-grow flex flex-col">
-                <h2 class="text-xl font-bold font-mono mb-2 text-zinc-600 dark:text-zinc-300">
+            class="archive-card">
+            <div class="archive-card-content">
+                <h2 class="archive-card-title">
                     <a href="https://github.com/btfranklin/StringBooster" target="_blank" rel="noopener noreferrer"
-                        class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">StringBooster</a>
+                        class="archive-card-link">StringBooster</a>
                 </h2>
-                <div class="text-zinc-500 dark:text-gray-500 mb-4 flex-grow text-sm [&_p]:mb-0">
+                <div class="archive-card-description">
                     <p>A utility belt for Swift Strings. It adds all those missing convenience methods you wish the standard library had for text manipulation.</p>
 
                 </div>
-                <div class="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
-                    <span class="text-xs font-mono text-zinc-400 dark:text-zinc-600 block">Last updated in
+                <div class="archive-card-footer">
+                    <span class="archive-card-date">Last updated in
                         May 2023</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-zinc-100 dark:bg-zinc-900/50 backdrop-blur-md rounded-xl shadow border border-zinc-200 dark:border-zinc-800 overflow-hidden flex flex-col">
-            <div class="p-6 flex-grow flex flex-col">
-                <h2 class="text-xl font-bold font-mono mb-2 text-zinc-600 dark:text-zinc-300">
+            class="archive-card">
+            <div class="archive-card-content">
+                <h2 class="archive-card-title">
                     <a href="https://github.com/btfranklin/PersonalityKit" target="_blank" rel="noopener noreferrer"
-                        class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">PersonalityKit</a>
+                        class="archive-card-link">PersonalityKit</a>
                 </h2>
-                <div class="text-zinc-500 dark:text-gray-500 mb-4 flex-grow text-sm [&_p]:mb-0">
+                <div class="archive-card-description">
                     <p>Simulates human-like personalities using the Big Five (OCEAN) model. Great for giving game characters distinct behavioral traits.</p>
 
                 </div>
-                <div class="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
-                    <span class="text-xs font-mono text-zinc-400 dark:text-zinc-600 block">Last updated in
+                <div class="archive-card-footer">
+                    <span class="archive-card-date">Last updated in
                         January 2023</span>
                 </div>
             </div>
         </article>
         <article data-project-card
-            class="bg-zinc-100 dark:bg-zinc-900/50 backdrop-blur-md rounded-xl shadow border border-zinc-200 dark:border-zinc-800 overflow-hidden flex flex-col">
-            <div class="p-6 flex-grow flex flex-col">
-                <h2 class="text-xl font-bold font-mono mb-2 text-zinc-600 dark:text-zinc-300">
+            class="archive-card">
+            <div class="archive-card-content">
+                <h2 class="archive-card-title">
                     <a href="https://github.com/btfranklin/ControlledChaos" target="_blank" rel="noopener noreferrer"
-                        class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">ControlledChaos</a>
+                        class="archive-card-link">ControlledChaos</a>
                 </h2>
-                <div class="text-zinc-500 dark:text-gray-500 mb-4 flex-grow text-sm [&_p]:mb-0">
+                <div class="archive-card-description">
                     <p>RNG is boring. This library provides sophisticated randomness tools, including Gaussian distributions and probability bags, for more organic procedural generation.</p>
 
                 </div>
-                <div class="mt-4 pt-4 border-t border-zinc-200 dark:border-zinc-800">
-                    <span class="text-xs font-mono text-zinc-400 dark:text-zinc-600 block">Last updated in
+                <div class="archive-card-footer">
+                    <span class="archive-card-date">Last updated in
                         January 2023</span>
                 </div>
             </div>
@@ -825,9 +825,9 @@
     })
 </script>
 
-<footer class="text-center py-8 text-zinc-500 dark:text-zinc-400 text-sm">
+<footer class="site-footer">
     <p>&copy;
-        <script>document.write(new Date().getFullYear())</script> B.T. Franklin. Built with Tailwind CSS, Coffee, and Codex.
+        <script>document.write(new Date().getFullYear())</script> B.T. Franklin. Built with Eleventy, Coffee, and Codex.
     </p>
 </footer>
     </div>

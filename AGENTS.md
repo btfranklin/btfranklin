@@ -5,31 +5,31 @@
   and passthrough assets. Treat it as the primary site source.
 - `site/projects/active/` and `site/projects/archived/` contain one Markdown source file per project card. Update the
   relevant card file instead of hand-editing the generated projects page.
-- `docs/` is the generated-but-committed GitHub Pages output. Do not hand-edit generated HTML or `docs/styles.min.css`.
+- `docs/` is the generated-but-committed GitHub Pages output. Do not hand-edit generated HTML or `docs/styles.css`.
 - `resume/` owns resume Markdown variants and export automation. The root build calls it before Eleventy renders
   `/resume/`.
 
 ## Build, Test, and Development Commands
-- `npm install` — install the root Eleventy, Tailwind, and validation toolchain.
-- `npm run build` — cleanly regenerates committed `docs/` output, resume exports, Eleventy pages, and Tailwind CSS.
-- `npm run build:site` — runs Eleventy only; use `npm run build` for normal full-site regeneration.
-- `npm run build:css` — compiles Tailwind utilities into `docs/styles.min.css`.
+- `npm install` — install the root Eleventy and validation toolchain.
+- `npm run build` — cleanly regenerates committed `docs/` output, resume exports, Eleventy pages, and passthrough assets.
+- `npm run build:site` — builds the resume and runs Eleventy. Use `npm run build` to regenerate the full site.
 - `npm run check:docs` — runs `perfect-doc check . --offline --no-banner` with `perfect-doc.toml` after Markdown changes.
   Install the native Perfect Doc executable on `PATH`. The check scans maintained Markdown and resolves site links
   from `docs/`. Sources can be outside this web root. Eleventy supplies some headings, so allow source fragments.
-- `npm run validate` — runs the offline documentation check and verifies generated CSS freshness, static links/assets,
+- `npm run validate` — runs the offline documentation check and verifies the published CSS copy, static links/assets,
   semantic page structure, clean-break routes,
   link policy, and crawler metadata.
 - `npm run serve` — serves Eleventy for local development.
 - `python3 -m http.server 9000 --directory docs` — serves the site locally; visit `http://localhost:9000` to verify content and assets.
 
 ## Coding Style & Naming Conventions
-- Templates/HTML: semantic landmarks (`<main>`, `<section>`), double-quoted attributes, Tailwind utility classes ordered
-  layout → spacing → color → state. Keep lines ≤120 chars where practical and favor descriptive `aria` labels.
+- Templates/HTML: semantic landmarks (`<main>`, `<section>`), double-quoted attributes, descriptive CSS classes.
+  Keep lines to 120 characters when practical. Use descriptive `aria` labels.
 - JavaScript (`site/assets/circuits.js` and inline snippets): vanilla ES2015+, 4-space indentation, `const`/`let`, single
   quotes, no semicolons. Keep helpers pure and prefer small classes like `Circuit` with self-explanatory methods.
-- CSS is Tailwind-generated. Extend design through `tailwind.config.js` or `input.css`, then rebuild; never patch
-  `docs/styles.min.css` directly.
+- Edit the main stylesheet in `site/assets/styles.css`. Eleventy copies it to `docs/styles.css`.
+  Use component classes and shared CSS custom properties. Scope the cheat-sheet styles to their light pages.
+  AI 2050 uses its own stylesheet.
 - Static assets live under `site/assets/` and are passed through to `docs/`; use lowercase, hyphenated filenames and
   web-safe formats.
 

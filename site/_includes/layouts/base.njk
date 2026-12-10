@@ -1,17 +1,17 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth dark">
+<html lang="en" class="site-theme">
 
 {% include "partials/head.njk" %}
 
 <body
-    class="bg-zinc-50 dark:bg-gray-950 text-zinc-900 dark:text-zinc-100 font-sans antialiased selection:bg-cyan-500 selection:text-white">
+    class="site-body">
 
-    <div id="circuitContainer" class="fixed inset-0 z-[-1] pointer-events-none opacity-40 dark:opacity-30">
-        <canvas id="circuitCanvas" class="w-full h-full"></canvas>
+    <div id="circuitContainer" class="circuit-background">
+        <canvas id="circuitCanvas" class="circuit-canvas"></canvas>
     </div>
     <script async defer src="/circuits.js"></script>
 
-    <div class="relative min-h-screen flex flex-col">
+    <div class="site-shell">
         {% include "partials/nav.njk" %}
         {{ content | safe }}
         {% if footer !== false %}

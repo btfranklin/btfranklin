@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth dark">
+<html lang="en" class="site-theme">
 
 <head>
     <meta charset="UTF-8" />
@@ -12,96 +12,96 @@
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap"
         rel="stylesheet">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link href="/styles.min.css" rel="stylesheet" />
+    <link href="/styles.css" rel="stylesheet" />
 </head>
 
 <body
-    class="bg-zinc-50 dark:bg-gray-950 text-zinc-900 dark:text-zinc-100 font-sans antialiased selection:bg-cyan-500 selection:text-white">
+    class="site-body">
 
-    <div id="circuitContainer" class="fixed inset-0 z-[-1] pointer-events-none opacity-40 dark:opacity-30">
-        <canvas id="circuitCanvas" class="w-full h-full"></canvas>
+    <div id="circuitContainer" class="circuit-background">
+        <canvas id="circuitCanvas" class="circuit-canvas"></canvas>
     </div>
     <script async defer src="/circuits.js"></script>
 
-    <div class="relative min-h-screen flex flex-col">
+    <div class="site-shell">
 <header
-    class="sticky top-0 z-20 border-b border-zinc-200/60 dark:border-zinc-800/70 bg-zinc-50/80 dark:bg-gray-950/75 backdrop-blur-md">
-    <div class="container mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4">
-        <a href="/" class="font-mono text-sm md:text-base font-bold uppercase tracking-wider">
+    class="site-header">
+    <div class="site-container site-header-inner">
+        <a href="/" class="site-name">
             B.T. Franklin
         </a>
-        <nav class="flex flex-wrap items-center justify-center gap-3 md:gap-6 text-xs md:text-sm font-mono uppercase tracking-wider">
+        <nav class="site-nav">
             <a href="/"
-                class="text-zinc-500 dark:text-zinc-400 hover:text-cyan-600 dark:hover:text-cyan-300 transition-colors">Projects</a>
+                class="site-nav-link">Projects</a>
             <a href="/creations/"
-                class="text-zinc-500 dark:text-zinc-400 hover:text-cyan-600 dark:hover:text-cyan-300 transition-colors">Creations</a>
+                class="site-nav-link">Creations</a>
             <a href="/writing/"
-                class="text-cyan-600 dark:text-cyan-300">Writing</a>
+                class="site-nav-current">Writing</a>
             <a href="/about/"
-                class="text-zinc-500 dark:text-zinc-400 hover:text-cyan-600 dark:hover:text-cyan-300 transition-colors">About Me</a>
+                class="site-nav-link">About Me</a>
         </nav>
     </div>
 </header>
-        <main class="flex-grow">
-    <div class="container mx-auto px-4 pt-10 pb-12">
-        <h1 class="text-3xl font-bold mb-8 font-mono text-zinc-800 dark:text-zinc-100 flex items-center">
-            <span class="border-b-4 border-cyan-500 pb-2">Writing</span>
+        <main class="expanding-main">
+    <div class="site-container page-content">
+        <h1 class="writing-title">
+            <span class="section-label">Writing</span>
         </h1>
 
-        <p class="mb-8 max-w-3xl text-zinc-600 dark:text-zinc-300 leading-relaxed">
+        <p class="writing-intro">
             The home of Chat G B.T. and longer-form articles on software architecture, technology, and creative work.
         </p>
 
         <section aria-labelledby="chat-g-bt-heading">
             <a href="/writing/chat-g-bt/"
-                class="group relative isolate block overflow-hidden rounded-lg border border-cyan-300/70 bg-gradient-to-br from-cyan-50/95 via-white/90 to-violet-100/90 p-6 shadow-xl transition-all duration-200 hover:-translate-y-1 hover:shadow-2xl dark:border-cyan-700/60 dark:from-cyan-950/80 dark:via-gray-950/90 dark:to-violet-950/80 md:p-8">
-                <div class="absolute -right-16 -top-20 -z-10 size-64 rounded-full bg-cyan-400/20 blur-3xl"
+                class="writing-feature">
+                <div class="writing-feature-glow-cyan"
                     aria-hidden="true"></div>
-                <div class="absolute -bottom-24 left-1/3 -z-10 size-64 rounded-full bg-violet-500/20 blur-3xl"
+                <div class="writing-feature-glow-violet"
                     aria-hidden="true"></div>
-                <div class="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
+                <div class="writing-feature-heading">
                     <div>
                         <h2 id="chat-g-bt-heading"
-                            class="font-mono text-3xl font-bold text-zinc-950 transition-colors group-hover:text-cyan-700 dark:text-white dark:group-hover:text-cyan-200 md:text-5xl">
+                            class="writing-feature-title">
                             Chat G B.T.
                         </h2>
-                        <p class="mt-2 font-mono text-sm font-semibold text-cyan-700 dark:text-cyan-300">
+                        <p class="writing-feature-kicker">
                             The Original Chat G
                         </p>
-                        <p class="mt-4 max-w-2xl text-zinc-700 dark:text-zinc-300 leading-relaxed">
+                        <p class="writing-feature-copy">
                             Original posts from B.T. Franklin, with ideas, observations, and a little old-school flavor.
                         </p>
                     </div>
                     <span
-                        class="w-fit shrink-0 rounded-md border border-cyan-500/40 bg-cyan-500/10 px-4 py-2 font-mono text-sm font-bold text-cyan-800 transition-colors group-hover:bg-cyan-500/20 dark:text-cyan-200">
+                        class="writing-feature-label">
                         Enter the blog →
                     </span>
                 </div>
             </a>
         </section>
 
-        <section class="mt-14" aria-labelledby="articles-heading">
-            <div class="mb-6">
-                <h2 id="articles-heading" class="font-mono text-2xl font-bold text-zinc-900 dark:text-zinc-100 md:text-3xl">
+        <section class="writing-articles" aria-labelledby="articles-heading">
+            <div class="writing-articles-header">
+                <h2 id="articles-heading" class="writing-articles-title">
                     Articles
                 </h2>
-                <p class="mt-2 max-w-2xl text-zinc-600 dark:text-zinc-400 leading-relaxed">
+                <p class="writing-articles-description">
                     Longer-form essays and reflections that stand on their own.
                 </p>
             </div>
 
-            <div class="space-y-6">
+            <div class="writing-article-list">
                 <a href="/writing/navigating-the-role-of-a-software-architect/"
-                    class="group block rounded-lg border border-violet-300/70 bg-white/85 p-6 shadow-lg backdrop-blur-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-2xl dark:border-violet-700/60 dark:bg-violet-950/30 md:p-8">
-                    <div class="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
+                    class="writing-article-card">
+                    <div class="writing-article-heading">
                         <h3
-                            class="font-mono text-2xl font-bold text-zinc-950 transition-colors group-hover:text-violet-600 dark:text-white dark:group-hover:text-violet-300 md:text-3xl">
+                            class="writing-article-title">
                             Navigating the Role of a Software Architect: Insights and Surprises
                         </h3>
-                        <time class="shrink-0 font-mono text-sm text-zinc-500 dark:text-zinc-400"
+                        <time class="writing-article-date"
                             datetime="2023-12-28T00:00:00.000Z">December 28, 2023</time>
                     </div>
-                    <p class="mt-4 text-zinc-700 dark:text-zinc-300 leading-relaxed">
+                    <p class="writing-article-copy">
                         A reflection on the communication, advocacy, breadth of experience, and continuous learning that shape software architecture.
                     </p>
                 </a>
@@ -110,9 +110,9 @@
     </div>
 </main>
 
-<footer class="text-center py-8 text-zinc-500 dark:text-zinc-400 text-sm">
+<footer class="site-footer">
     <p>&copy;
-        <script>document.write(new Date().getFullYear())</script> B.T. Franklin. Built with Tailwind CSS, Coffee, and Codex.
+        <script>document.write(new Date().getFullYear())</script> B.T. Franklin. Built with Eleventy, Coffee, and Codex.
     </p>
 </footer>
     </div>

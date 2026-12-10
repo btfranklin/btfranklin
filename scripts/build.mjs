@@ -22,7 +22,3 @@ execFileSync('pdm', ['run', 'build'], {
 execFileSync('npx', ['eleventy'], {
     stdio: 'inherit',
 })
-
-execFileSync('npx', ['tailwindcss', '-i', './input.css', '-o', './docs/styles.min.css'], {
-    stdio: 'inherit',
-})

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth dark">
+<html lang="en" class="site-theme">
 
 <head>
     <meta charset="UTF-8" />
@@ -12,98 +12,98 @@
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap"
         rel="stylesheet">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link href="/styles.min.css" rel="stylesheet" />
+    <link href="/styles.css" rel="stylesheet" />
 </head>
 
 <body
-    class="bg-zinc-50 dark:bg-gray-950 text-zinc-900 dark:text-zinc-100 font-sans antialiased selection:bg-cyan-500 selection:text-white">
+    class="site-body">
 
-    <div id="circuitContainer" class="fixed inset-0 z-[-1] pointer-events-none opacity-40 dark:opacity-30">
-        <canvas id="circuitCanvas" class="w-full h-full"></canvas>
+    <div id="circuitContainer" class="circuit-background">
+        <canvas id="circuitCanvas" class="circuit-canvas"></canvas>
     </div>
     <script async defer src="/circuits.js"></script>
 
-    <div class="relative min-h-screen flex flex-col">
+    <div class="site-shell">
 <header
-    class="sticky top-0 z-20 border-b border-zinc-200/60 dark:border-zinc-800/70 bg-zinc-50/80 dark:bg-gray-950/75 backdrop-blur-md">
-    <div class="container mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4">
-        <a href="/" class="font-mono text-sm md:text-base font-bold uppercase tracking-wider">
+    class="site-header">
+    <div class="site-container site-header-inner">
+        <a href="/" class="site-name">
             B.T. Franklin
         </a>
-        <nav class="flex flex-wrap items-center justify-center gap-3 md:gap-6 text-xs md:text-sm font-mono uppercase tracking-wider">
+        <nav class="site-nav">
             <a href="/"
-                class="text-zinc-500 dark:text-zinc-400 hover:text-cyan-600 dark:hover:text-cyan-300 transition-colors">Projects</a>
+                class="site-nav-link">Projects</a>
             <a href="/creations/"
-                class="text-zinc-500 dark:text-zinc-400 hover:text-cyan-600 dark:hover:text-cyan-300 transition-colors">Creations</a>
+                class="site-nav-link">Creations</a>
             <a href="/writing/"
-                class="text-zinc-500 dark:text-zinc-400 hover:text-cyan-600 dark:hover:text-cyan-300 transition-colors">Writing</a>
+                class="site-nav-link">Writing</a>
             <a href="/about/"
-                class="text-cyan-600 dark:text-cyan-300">About Me</a>
+                class="site-nav-current">About Me</a>
         </nav>
     </div>
 </header>
-        <main class="flex-grow">
-            <section class="container mx-auto px-4 pt-12 pb-10 md:pt-18 md:pb-14">
+        <main class="expanding-main">
+            <section class="site-container about-intro">
                 <div
-                    class="border border-zinc-200 dark:border-zinc-800 bg-white/75 dark:bg-gray-900/70 backdrop-blur-sm rounded-lg shadow-2xl">
+                    class="about-panel">
                     <div
-                        class="grid grid-cols-1 lg:grid-cols-[220px_1fr] gap-8 items-center border-b border-zinc-200 dark:border-zinc-800 p-6 md:p-8">
+                        class="profile">
                         <img src="https://avatars.githubusercontent.com/u/23176608?v=4" alt="Portrait of B.T. Franklin"
-                            class="mx-auto lg:mx-0 h-44 w-44 rounded-full border-4 border-cyan-500/70 object-cover shadow-xl">
+                            class="profile-photo">
                         <div>
                             <h1
-                                class="font-mono text-3xl md:text-4xl font-bold leading-tight text-zinc-950 dark:text-white">
+                                class="profile-title">
                                 B.T. Franklin
                             </h1>
-                            <p class="mt-3 text-2xl md:text-3xl text-zinc-700 dark:text-zinc-300 font-light">
-                                Software Architect <span class="text-cyan-500">//</span> Applied AI Technologist
-                                <span class="text-cyan-500">//</span> Computational Creativity Researcher
+                            <p class="profile-subtitle">
+                                Software Architect <span class="profile-accent">//</span> Applied AI Technologist
+                                <span class="profile-accent">//</span> Computational Creativity Researcher
                             </p>
-                            <p class="mt-6 text-lg leading-relaxed text-zinc-700 dark:text-zinc-300 max-w-4xl">
+                            <p class="profile-summary">
                                 I build
-                                <span class="font-bold text-blue-600 dark:text-blue-400">AI and creative systems</span>
+                                <span class="profile-highlight">AI and creative systems</span>
                                 at the intersection of
                                 software architecture, generative tools, and
-                                <span class="font-bold text-blue-600 dark:text-blue-400">long-term technological optimism</span>.
+                                <span class="profile-highlight">long-term technological optimism</span>.
                                 My work spans
                                 enterprise software, open-source AI tooling,
-                                <span class="font-bold text-blue-600 dark:text-blue-400">computational creativity research</span>,
+                                <span class="profile-highlight">computational creativity research</span>,
                                 and experiments in how machines can extend
-                                <span class="font-bold text-blue-600 dark:text-blue-400">human imagination</span>, agency, and
+                                <span class="profile-highlight">human imagination</span>, agency, and
                                 capability.
                             </p>
-                            <div class="mt-8 grid grid-cols-1 md:grid-cols-4 gap-6 justify-items-center text-center">
+                            <div class="profile-details">
                                 <div>
                                     <h2
-                                        class="text-sm uppercase tracking-widest font-mono text-zinc-500 dark:text-zinc-400 mb-2">
+                                        class="profile-detail-label">
                                         Current Role
                                     </h2>
-                                    <p class="text-zinc-700 dark:text-zinc-300">
+                                    <p class="profile-detail">
                                         Founder and Principal Engineer at Manage AI
                                     </p>
                                 </div>
                                 <div>
                                     <h2
-                                        class="text-sm uppercase tracking-widest font-mono text-zinc-500 dark:text-zinc-400 mb-2">
+                                        class="profile-detail-label">
                                         RÉSUMÉ
                                     </h2>
                                     <a href="/resume/"
-                                        class="inline-flex items-center rounded-md border border-cyan-500 px-4 py-2 text-sm font-mono text-cyan-700 dark:text-cyan-300 hover:bg-cyan-500 hover:text-white transition-colors">
+                                        class="outline-button">
                                         Applied AI Technical Lead / Software Architect
                                     </a>
                                 </div>
                                 <div>
                                     <h2
-                                        class="text-sm uppercase tracking-widest font-mono text-zinc-500 dark:text-zinc-400 mb-2">
+                                        class="profile-detail-label">
                                         Connect
                                     </h2>
-                                    <div class="flex justify-center space-x-4">
+                                    <div class="social-links">
                                         <a href="https://www.linkedin.com/in/btfranklin/" aria-label="btfranklin on LinkedIn"
                                             title="btfranklin on LinkedIn" rel="nofollow noopener noreferrer"
-                                            target="_blank" class="group">
+                                            target="_blank" class="social-link">
                                             <div
-                                                class="bg-white dark:bg-gray-800 p-2 rounded-lg shadow-md border border-zinc-200 dark:border-zinc-700 transform transition-all duration-300 group-hover:scale-110 group-hover:shadow-xl group-hover:border-blue-500">
-                                                <svg class="h-8 w-8 text-blue-700 dark:text-blue-400" aria-hidden="true"
+                                                class="social-icon">
+                                                <svg class="social-glyph social-glyph-blue" aria-hidden="true"
                                                     xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"
                                                     fill="currentColor">
                                                     <path
@@ -114,10 +114,10 @@
                                         </a>
                                         <a href="https://github.com/btfranklin" aria-label="btfranklin on GitHub"
                                             title="btfranklin on GitHub" target="_blank" rel="noopener noreferrer"
-                                            class="group">
+                                            class="social-link">
                                             <div
-                                                class="bg-white dark:bg-gray-800 p-2 rounded-lg shadow-md border border-zinc-200 dark:border-zinc-700 transform transition-all duration-300 group-hover:scale-110 group-hover:shadow-xl group-hover:border-gray-400">
-                                                <svg class="h-8 w-8 text-gray-900 dark:text-white" aria-hidden="true"
+                                                class="social-icon">
+                                                <svg class="social-glyph" aria-hidden="true"
                                                     viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"
                                                     fill="currentColor">
                                                     <path
@@ -128,10 +128,10 @@
                                         </a>
                                         <a href="https://bsky.app/profile/btfranklin.info" aria-label="btfranklin.info on BlueSky"
                                             title="btfranklin.info on BlueSky" target="_blank" rel="noopener noreferrer"
-                                            class="group">
+                                            class="social-link">
                                             <div
-                                                class="bg-white dark:bg-gray-800 p-2 rounded-lg shadow-md border border-zinc-200 dark:border-zinc-700 transform transition-all duration-300 group-hover:scale-110 group-hover:shadow-xl group-hover:border-blue-500">
-                                                <svg class="h-8 w-8 text-blue-500 dark:text-blue-400"
+                                                class="social-icon">
+                                                <svg class="social-glyph social-glyph-blue"
                                                     viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"
                                                     fill="currentColor">
                                                     <path
@@ -143,34 +143,34 @@
                                 </div>
                                 <div>
                                     <h2
-                                        class="text-sm uppercase tracking-widest font-mono text-zinc-500 dark:text-zinc-400 mb-2">
+                                        class="profile-detail-label">
                                         Email
                                     </h2>
-                                    <span id="email" class="inline-flex"></span>
+                                    <span id="email" class="email-placeholder"></span>
                                 </div>
                             </div>
                         </div>
                     </div>
 
-                    <div class="p-6 md:p-8">
-                        <div class="space-y-5 max-w-4xl">
+                    <div class="about-panel-content">
+                        <div class="about-details">
                             <section>
-                                <h2 class="font-mono text-lg text-cyan-600 dark:text-cyan-300 mb-2">Software Architecture</h2>
-                                <p class="text-zinc-700 dark:text-zinc-300 leading-relaxed">
+                                <h2 class="about-detail-title">Software Architecture</h2>
+                                <p class="about-detail-copy">
                                     I care about durable systems, clear boundaries, and pragmatic engineering choices
                                     that keep complex software understandable as it grows.
                                 </p>
                             </section>
                             <section>
-                                <h2 class="font-mono text-lg text-cyan-600 dark:text-cyan-300 mb-2">Applied AI</h2>
-                                <p class="text-zinc-700 dark:text-zinc-300 leading-relaxed">
+                                <h2 class="about-detail-title">Applied AI</h2>
+                                <p class="about-detail-copy">
                                     I love building AI things: turning LLM capabilities into understandable tools,
                                     stable workflows, and useful interfaces instead of demos that only work once.
                                 </p>
                             </section>
                             <section>
-                                <h2 class="font-mono text-lg text-cyan-600 dark:text-cyan-300 mb-2">Computational Creativity</h2>
-                                <p class="text-zinc-700 dark:text-zinc-300 leading-relaxed">
+                                <h2 class="about-detail-title">Computational Creativity</h2>
+                                <p class="about-detail-copy">
                                     I have presented my independent research in computational creativity
                                     internationally at the Generative Art Conference and Computer Simulation of
                                     Musical Creativity Conference, covering generative music,
@@ -178,16 +178,16 @@
                                 </p>
                             </section>
                             <section>
-                                <h2 class="font-mono text-lg text-cyan-600 dark:text-cyan-300 mb-2">Futurist / Extropian</h2>
-                                <p class="text-zinc-700 dark:text-zinc-300 leading-relaxed">
+                                <h2 class="about-detail-title">Futurist / Extropian</h2>
+                                <p class="about-detail-copy">
                                     I am drawn to optimistic, agency-centered views of technology: better tools,
                                     longer horizons, intelligence amplification, and practical ways to expand what
                                     people can understand, create, and become.
                                 </p>
                             </section>
                             <section>
-                                <h2 class="font-mono text-lg text-cyan-600 dark:text-cyan-300 mb-2">World Traveler</h2>
-                                <p class="text-zinc-700 dark:text-zinc-300 leading-relaxed">
+                                <h2 class="about-detail-title">World Traveler</h2>
+                                <p class="about-detail-copy">
                                     I believe travel is the most powerful way to broaden perspective. I love standing
                                     in physical places with direct connections to the past, feeling transported hundreds
                                     or thousands of years backward, and experiencing how others live in the world. I
@@ -195,8 +195,8 @@
                                 </p>
                             </section>
                             <section>
-                                <h2 class="font-mono text-lg text-cyan-600 dark:text-cyan-300 mb-2">Open Source</h2>
-                                <p class="text-zinc-700 dark:text-zinc-300 leading-relaxed">
+                                <h2 class="about-detail-title">Open Source</h2>
+                                <p class="about-detail-copy">
                                     My public repositories show a long arc from Swift creative libraries to current
                                     Python, TypeScript, JavaScript, Django, and agentic AI projects.
                                 </p>
@@ -206,19 +206,19 @@
                 </div>
             </section>
 
-            <section class="container mx-auto px-4 py-12">
-                <h2 class="text-3xl font-bold mb-8 text-center font-mono text-zinc-800 dark:text-zinc-100">
-                    <span class="border-b-4 border-purple-500 pb-2">My CliftonStrengths</span>
+            <section class="site-container interests">
+                <h2 class="interests-title">
+                    <span class="interests-label">My CliftonStrengths</span>
                 </h2>
-                <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+                <div class="interest-grid">
                     <div
-                        class="bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm rounded-lg overflow-hidden shadow-md border-t-4 border-blue-600 hover:shadow-lg transition-shadow">
-                        <div class="bg-blue-600/10 dark:bg-blue-600/20 p-4 text-center">
-                            <h3 class="text-blue-700 dark:text-blue-300 font-bold text-lg uppercase tracking-wider">
+                        class="interest-card interest-card-blue">
+                        <div class="interest-header">
+                            <h3 class="interest-title">
                                 Futuristic</h3>
                         </div>
-                        <div class="p-4">
-                            <p class="text-sm text-zinc-600 dark:text-gray-300 leading-relaxed">
+                        <div class="interest-copy">
+                            <p class="interest-text">
                                 Visionary dreamer, sees detailed and inspirational visions of the future, energizes
                                 self and others.
                             </p>
@@ -226,13 +226,13 @@
                     </div>
 
                     <div
-                        class="bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm rounded-lg overflow-hidden shadow-md border-t-4 border-amber-500 hover:shadow-lg transition-shadow">
-                        <div class="bg-amber-500/10 dark:bg-amber-500/20 p-4 text-center">
-                            <h3 class="text-amber-700 dark:text-amber-300 font-bold text-lg uppercase tracking-wider">
+                        class="interest-card interest-card-amber">
+                        <div class="interest-header">
+                            <h3 class="interest-title">
                                 Activator</h3>
                         </div>
-                        <div class="p-4">
-                            <p class="text-sm text-zinc-600 dark:text-gray-300 leading-relaxed">
+                        <div class="interest-copy">
+                            <p class="interest-text">
                                 Impatient for action, believes that only action leads to performance and learning, eager
                                 to take the next step.
                             </p>
@@ -240,14 +240,14 @@
                     </div>
 
                     <div
-                        class="bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm rounded-lg overflow-hidden shadow-md border-t-4 border-emerald-600 hover:shadow-lg transition-shadow">
-                        <div class="bg-emerald-600/10 dark:bg-emerald-600/20 p-4 text-center">
+                        class="interest-card interest-card-emerald">
+                        <div class="interest-header">
                             <h3
-                                class="text-emerald-700 dark:text-emerald-300 font-bold text-lg uppercase tracking-wider">
+                                class="interest-title">
                                 Intellection</h3>
                         </div>
-                        <div class="p-4">
-                            <p class="text-sm text-zinc-600 dark:text-gray-300 leading-relaxed">
+                        <div class="interest-copy">
+                            <p class="interest-text">
                                 Enjoys thinking and mental activity, cherishes introspective time alone for musing and
                                 reflection.
                             </p>
@@ -255,13 +255,13 @@
                     </div>
 
                     <div
-                        class="bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm rounded-lg overflow-hidden shadow-md border-t-4 border-violet-600 hover:shadow-lg transition-shadow">
-                        <div class="bg-violet-600/10 dark:bg-violet-600/20 p-4 text-center">
-                            <h3 class="text-violet-700 dark:text-violet-300 font-bold text-lg uppercase tracking-wider">
+                        class="interest-card interest-card-violet">
+                        <div class="interest-header">
+                            <h3 class="interest-title">
                                 Strategic</h3>
                         </div>
-                        <div class="p-4">
-                            <p class="text-sm text-zinc-600 dark:text-gray-300 leading-relaxed">
+                        <div class="interest-copy">
+                            <p class="interest-text">
                                 Possesses a distinct way of thinking, sees patterns and evaluates potential obstacles,
                                 selecting the best strategy.
                             </p>
@@ -269,13 +269,13 @@
                     </div>
 
                     <div
-                        class="bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm rounded-lg overflow-hidden shadow-md border-t-4 border-red-600 hover:shadow-lg transition-shadow">
-                        <div class="bg-red-600/10 dark:bg-red-600/20 p-4 text-center">
-                            <h3 class="text-red-700 dark:text-red-300 font-bold text-lg uppercase tracking-wider">
+                        class="interest-card interest-card-red">
+                        <div class="interest-header">
+                            <h3 class="interest-title">
                                 Learner</h3>
                         </div>
-                        <div class="p-4">
-                            <p class="text-sm text-zinc-600 dark:text-gray-300 leading-relaxed">
+                        <div class="interest-copy">
+                            <p class="interest-text">
                                 Energized by the process of learning, enjoys the journey from ignorance to competence,
                                 thrives in dynamic environments.
                             </p>
@@ -288,9 +288,9 @@
 <script>
         const emailAddress = 'brandon.franklin' + '&#64;' + 'gmail.com'
         const emailLink = `
-            <a href="mailto:${emailAddress}" title="Email B.T. Franklin" class="group inline-flex">
-                <span class="inline-flex bg-white dark:bg-gray-800 p-2 rounded-lg shadow-md border border-zinc-200 dark:border-zinc-700 transform transition-all duration-300 group-hover:scale-110 group-hover:shadow-xl group-hover:border-cyan-500">
-                    <svg class="h-8 w-8 text-cyan-600 dark:text-cyan-400" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <a href="mailto:${emailAddress}" title="Email B.T. Franklin" class="social-link email-link">
+                <span class="social-icon">
+                    <svg class="social-glyph" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z"></path>
                         <path d="m22 8-9.1 5.7a1.8 1.8 0 0 1-1.8 0L2 8"></path>
                     </svg>
@@ -299,9 +299,9 @@
         document.getElementById('email').innerHTML = emailLink
     </script>
 
-<footer class="text-center py-8 text-zinc-500 dark:text-zinc-400 text-sm">
+<footer class="site-footer">
     <p>&copy;
-        <script>document.write(new Date().getFullYear())</script> B.T. Franklin. Built with Tailwind CSS, Coffee, and Codex.
+        <script>document.write(new Date().getFullYear())</script> B.T. Franklin. Built with Eleventy, Coffee, and Codex.
     </p>
 </footer>
     </div>

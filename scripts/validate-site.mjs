@@ -1,12 +1,11 @@
-import { execFileSync } from 'node:child_process'
-import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync } from 'node:fs'
-import { tmpdir } from 'node:os'
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs'
 import { dirname, extname, join, normalize, relative, resolve } from 'node:path'
 
 const scriptDir = dirname(new URL(import.meta.url).pathname)
 const repoRoot = resolve(scriptDir, '..')
 const docsDir = join(repoRoot, 'docs')
-const generatedCss = join(docsDir, 'styles.min.css')
+const sourceCss = join(repoRoot, 'site/assets/styles.css')
+const publishedCss = join(docsDir, 'styles.css')
 const primaryPages = new Set([
     'docs/index.html',
     'docs/about/index.html',
@@ -41,7 +40,7 @@ const requiredOutputs = [
     'docs/downloads/bt-franklin-resume-application.pdf',
     'docs/llms.txt',
     'docs/sitemap.txt',
-    'docs/styles.min.css',
+    'docs/styles.css',
     'docs/writing/chat-g-bt/index.html',
     'docs/writing/chat-g-bt/feed.xml',
 ]
@@ -56,6 +55,7 @@ const staleCleanBreakFiles = [
     'docs/cheat-sheets/django-step-by-step.html',
 ]
 const forbiddenOutputs = [
+    'docs/styles.min.css',
     'docs/downloads/bt-franklin-resume-application.docx',
 ]
 
@@ -134,22 +134,12 @@ function localReferenceExists(filePath, value) {
 }
 
 function validateFreshCss() {
-    const tempDir = mkdtempSync(join(tmpdir(), 'btfranklin-css-'))
-    const tempCss = join(tempDir, 'styles.min.css')
     try {
-        execFileSync('npx', ['tailwindcss', '-i', './input.css', '-o', tempCss], {
-            cwd: repoRoot,
-            stdio: 'pipe',
-        })
-        const expected = readFileSync(tempCss)
-        const actual = readFileSync(generatedCss)
-        if (!expected.equals(actual)) {
-            addError(generatedCss, 'generated CSS is stale; run npm run build:css')
+        if (!readFileSync(sourceCss).equals(readFileSync(publishedCss))) {
+            addError(publishedCss, 'published CSS differs from site/assets/styles.css. Run npm run build')
         }
     } catch (error) {
-        errors.push(`tailwind build - failed to generate comparison CSS: ${error.message}`)
-    } finally {
-        rmSync(tempDir, { recursive: true, force: true })
+        addError(publishedCss, `cannot compare the published CSS with its source: ${error.message}`)
     }
 }
 
@@ -162,11 +152,11 @@ function validateHtmlFile(filePath) {
     }
 
     for (const match of source.matchAll(/<style\b[\s\S]*?<\/style>/gi)) {
-        addError(filePath, 'inline <style> blocks are not allowed; move styles to input.css', lineForIndex(source, match.index))
+        addError(filePath, 'inline <style> blocks are not allowed; move styles to site/assets/styles.css', lineForIndex(source, match.index))
     }
 
     for (const match of source.matchAll(/\sstyle\s*=/gi)) {
-        addError(filePath, 'inline style attributes are not allowed; use Tailwind utilities', lineForIndex(source, match.index))
+        addError(filePath, 'inline style attributes are not allowed; use classes from site/assets/styles.css', lineForIndex(source, match.index))
     }
 
     const relativePath = repoPath(filePath)

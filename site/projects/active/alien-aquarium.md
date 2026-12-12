@@ -2,7 +2,7 @@
 title: "alien-aquarium"
 repo_url: "https://github.com/btfranklin/alien-aquarium"
 status: "active"
-order: 1
+order: 5
 updated: "December 2026"
 tags:
   - "project"

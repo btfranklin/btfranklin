@@ -2,7 +2,7 @@
 title: "paintcan"
 repo_url: "https://github.com/btfranklin/paintcan"
 status: "active"
-order: 10
+order: 12
 updated: "November 2026"
 tags:
   - "project"

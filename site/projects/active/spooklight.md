@@ -2,7 +2,7 @@
 title: "spooklight"
 repo_url: "https://github.com/btfranklin/spooklight"
 status: "active"
-order: 15
+order: 16
 updated: "July 2026"
 tags:
   - "project"

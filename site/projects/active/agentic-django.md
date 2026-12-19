@@ -2,7 +2,7 @@
 title: "agentic-django"
 repo_url: "https://github.com/btfranklin/agentic-django"
 status: "active"
-order: 13
+order: 15
 updated: "November 2026"
 tags:
   - "project"

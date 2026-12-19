@@ -2,7 +2,7 @@
 title: "syncretic-mind"
 repo_url: "https://github.com/btfranklin/syncretic-mind"
 status: "active"
-order: 2
+order: 6
 updated: "December 2026"
 tags:
   - "project"

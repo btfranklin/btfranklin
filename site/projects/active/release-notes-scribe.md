@@ -2,7 +2,7 @@
 title: "release-notes-scribe"
 repo_url: "https://github.com/btfranklin/release-notes-scribe"
 status: "active"
-order: 4
+order: 8
 updated: "December 2026"
 tags:
   - "project"

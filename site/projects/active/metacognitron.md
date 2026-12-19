@@ -2,7 +2,7 @@
 title: "metacognitron"
 repo_url: "https://github.com/btfranklin/metacognitron"
 status: "active"
-order: 1
+order: 2
 updated: "December 2026"
 tags:
   - "project"

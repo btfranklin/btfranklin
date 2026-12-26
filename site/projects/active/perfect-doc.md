@@ -2,7 +2,7 @@
 title: "perfect-doc"
 repo_url: "https://github.com/btfranklin/perfect-doc"
 status: "active"
-order: 4
+order: 5
 updated: "December 2026"
 tags:
   - "project"

@@ -2,7 +2,7 @@
 title: "reviews-for-glory"
 repo_url: "https://github.com/btfranklin/reviews-for-glory"
 status: "active"
-order: 7
+order: 11
 updated: "December 2026"
 tags:
   - "project"

@@ -2,7 +2,7 @@
 title: "ship-shape"
 repo_url: "https://github.com/btfranklin/ship-shape"
 status: "active"
-order: 16
+order: 19
 updated: "October 2026"
 tags:
   - "project"

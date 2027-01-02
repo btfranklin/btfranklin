@@ -2,7 +2,7 @@
 title: "compendiumscribe"
 repo_url: "https://github.com/btfranklin/compendiumscribe"
 status: "active"
-order: 10
+order: 14
 updated: "November 2026"
 tags:
   - "project"

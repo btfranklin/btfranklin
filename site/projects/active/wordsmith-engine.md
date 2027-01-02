@@ -2,8 +2,8 @@
 title: "wordsmith-engine"
 repo_url: "https://github.com/btfranklin/wordsmith-engine"
 status: "active"
-order: 11
-updated: "November 2026"
+order: 4
+updated: "December 2026"
 tags:
   - "project"
 permalink: false

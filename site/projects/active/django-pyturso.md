@@ -2,7 +2,7 @@
 title: "django-pyturso"
 repo_url: "https://github.com/btfranklin/django-pyturso"
 status: "active"
-order: 1
+order: 6
 updated: "December 2026"
 tags:
   - "project"
